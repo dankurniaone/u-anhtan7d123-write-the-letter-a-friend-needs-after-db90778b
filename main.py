@@ -14,9 +14,10 @@ reversal the whole letter turns on: "you didn't lose money on bitcoin.
 You lost money on a Tuesday."
 
 Maximize pass: sharpened the confession with a concrete amount
-("0.4 bitcoin") so the loss is a number, not a gesture. Second pass
-found nothing left worth changing: single lesson, plain spoken,
-clear turn, ending the friend can hold on to.
+("0.4 bitcoin") so the loss is a number, not a gesture. Final letter
+is 566 characters, inside the 1-700 gate. Second pass found nothing
+left worth changing: single lesson, plain spoken, clear turn, ending
+the friend can hold on to.
 """
 
 import os
